@@ -623,8 +623,9 @@ function customEvent() {
 function headers() {
   const result = {};
   if (data.forwardClient !== false) {
-    const ip = firstSet(eventData.ip_override, getRemoteAddress());
-    const ua = firstSet(eventData.user_agent, getRequestHeader('user-agent'));
+    // The request is only read if the event has no ip_override / user_agent.
+    const ip = isSet(eventData.ip_override) ? str(eventData.ip_override) : str(getRemoteAddress());
+    const ua = isSet(eventData.user_agent) ? str(eventData.user_agent) : str(getRequestHeader('user-agent'));
     if (ip !== '') result['X-Forwarded-For'] = ip;
     if (ua !== '') result['User-Agent'] = ua;
   }
@@ -834,6 +835,36 @@ ___SERVER_PERMISSIONS___
                   {
                     "type": 1,
                     "string": "user-agent"
+                  }
+                ]
+              },
+              {
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "forwarded"
+                  }
+                ]
+              },
+              {
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-forwarded-for"
                   }
                 ]
               }
@@ -1126,4 +1157,4 @@ setup: |-
 
 ___NOTES___
 
-Created on 09.12.2026, 16:33:58
+Created on 09.12.2026, 22:29:52
