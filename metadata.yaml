@@ -1,5 +1,5 @@
-homepage: "https://github.com/mbaersch/etracker-tag-server"
-documentation: "https://github.com/mbaersch/etracker-tag-server#readme"
+homepage: "https://github.com/mbaersch/etracker-capi-server"
+documentation: "https://github.com/mbaersch/etracker-capi-server#readme"
 versions:
   - sha: 8f1140c42fabe986a52ae7056c037d428effca37
     changeNotes: Initial release.
