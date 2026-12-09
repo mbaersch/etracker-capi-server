@@ -1,4 +1,4 @@
-# etracker Conversions & Events (unofficial) – Server-side GTM Tag Template
+# etracker Conversion API (unofficial) – Server-side GTM Tag Template
 
 An **unofficial** server-side Google Tag Manager tag template for [etracker Analytics](https://www.etracker.com/).
 It sends orders, conversions and custom events from a client (e.g. GA4) to the documented
@@ -12,7 +12,7 @@ also with the real IP address of the visitor. Orders, conversions and custom eve
 appear in the reports.
 
 Leads can be confirmed or orders cancelled with the companion template
-[etracker Lead to Sale (unofficial) – Server-side](https://github.com/mbaersch/etracker-leadsale-server).
+[etracker Lead to Sale Confirmation API (unofficial) – Server-side](https://github.com/mbaersch/etracker-leadsale-server).
 
 This template is not affiliated with or supported by etracker.
 
