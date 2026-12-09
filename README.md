@@ -15,6 +15,7 @@ Leads can be confirmed or orders cancelled with the companion template
 [etracker Lead to Sale Confirmation API (unofficial) – Server-side](https://github.com/mbaersch/etracker-leadsale-server).
 
 This template is not affiliated with or supported by etracker.
+
 ![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-submitted-orange) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/etracker-capi-server) ![License](https://img.shields.io/github/license/mbaersch/etracker-capi-server)
 
 ## Setup
