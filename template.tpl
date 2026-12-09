@@ -13,7 +13,7 @@ ___INFO___
   "id": "cvt_temp_public_id",
   "version": 1,
   "securityGroups": [],
-  "displayName": "etracker (unofficial)",
+  "displayName": "etracker Conversions & Events (unofficial)",
   "categories": [
     "ANALYTICS",
     "CONVERSIONS"
@@ -23,7 +23,7 @@ ___INFO___
     "displayName": "mbaersch",
     "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAQ9UlEQVR42sWbWXMc13XHf+fe7sG+kAAhbgBJiKAoUotFWZZkm5QoWbJLjrYkUuxUuVKppPKQT5A8yXrLB8hTnmI7qfJSroqrbCsuUpJt7aJorWRIiaQkghLNHdsAmOm+9+Th9mAGg1kaoJxMVRdmBj3d957lf875n9NC9lIQnkHkWfyH39rZMWYXxkrG3i1G78HrhKjpVyFSEKT6I4AVn9u9Vnv+6l4qQmLRqUT5yFpeiRJ5q3PL2Un5NxJ9BsOzqGR3FwB9BiPP4gGuPrnldpPa/cA+UW40Rke8Sj8QIyqqIv+XGzQQFrZ0wVa3V0REARUoi+q0hwsGThnDUR/xct/PJ48B6FNY+RlOVBER9MJTe3o756cP+Mh+L1Ie7I3MBoyAKqnXsIj/Bw3LGi4jgBGwRsAIPvXMO39eRQ6J8qNen7wqvzw/r4pEAC/eR9S5OHc/1vyTgbuNEM0mPtVwLakaffvlyJ/MsvNcve7/qWowCzQyssl5/a4qo9NE/6JP8TzgIxH08re37lPxfytq7i0YTBosLZIGJrYaA1j1gtue3+7+Gq4gK5fiFWIjccmz31g9Xyxvu9grn74T6VN7emcXZ+43Ig8ZEZN6Va+oCOb69VmDklL5WzlY6c9K8HjV7L2G9/UiauFi2uR7p3gUiY1EzukjTvybes/Wk9HMQvFWrNzVE9m+2cQnQJwD5vLZgdQIUBV8Ci5FnQPvQX3N6QJiEWPA2nCIya5B9RrXsRoFSb2mvQUzOJf4r0wN2t9HXtJvGW93Aopilrx+jTdc2rJ68CD4LN4I2AgpdIa/xtRsMNO09+Ad6lKoCKkiwHphrBJzlmxOEWPEi5qdJuJgFGHvV2FT4lVUMNerfK2YuHpwPmw27kC6e5GhjZgt48jGUczAMNI9AIUCOIeWFtC5KfTyefz5T/AXzqHTl9HFBUhK4ZrGZO6hq0Sl2vVhnFMB3WSsvy/yws1AX+J0SUprcvvKAr2ipQWkswszugu7bTdmdAKzcQwZ3oT0r0d6+qCjG4kLYCx4H9wiWYSFIlqcRqevoBc/x507hT97EvfxcfTiOTQuQFTIBOHXZKGJUxAdwMvNETAIWH9d7i5hE6UFxFrsjr3YvXdhJ76E3X4zsnEb0jfYPnJ0dUP/eoTRJZ83l87hJ09jTr+PP/Y67n+O4mevIVEMNl6TELJfFDwyKDOPjX0BYTvz344u7PgeCg9+B3v3N8JmjM1g2AcYqo8KdddRBanze1VFvMN9fJzkVz8gPfo8On01hIM1+KwRcF7LiBTbCqAtyBgLziEDQ8T3Pkz86N9jNo4F7awaUdqkuqr4mau4F35OcvjH+HNnUDRzPb8mAUR5I3n9QrBRML+kjNl2E/H+R4n3/xmyZWf1HNXqlnLFVml8r6VyzWAGhpAH/hIKHSSHfoI7/V4Ir3EnuHTVmUu0Jou3EZRLgMeO7iJ68Gni+x9H1m8E7zIB2Sab0poVal2+JMv/LntfiSwOGVhPtP8x1EbofxXx5z4Cl64pEc9npNIgaXMJsn4D8cPfoXD/k2HzLg0uYaOlH0izBEkk83ETTNiY6vdN12EgisElSP86ogOPEz/wFHLDWFCISOPtS3PPMprXNbVmEWkJM7yJeP+TxA8+DetHgg/aqLlJq4YkRzUfoLY6z4T7mO5e4m88TbTvINLdV80RRJqvv6EL5CpfpXqluBN721eJH/orGBha5qsNYcylQThiIU3wl8+j1y7CwiyapoiJoKsbGRjCbBiFjo7sdw61duX1RJY2KutHiO68Dz/5If7EUdSvzgXyY4CEigIDZusE0Ze/gdmxJ2hLpMbnmwBmUsJ/egL34Xv4cx/hr16A4gyaJpkAepD1I9itu7B77sSM7YJCZ/UaDV1DwSt21x1Et95L+aP3Qgq9agFo/jAltkB06z3Y3XeGhVXS01qjr6XKRCApkb79e5L//k/Sk3+A4gyiGrK/ysnWIsaSdvVi99xN/NDTRPvuQ+KOtgFD1t+AuekOZONWdPJ0EIK1oNqw4JYaS41yMTqV3N4YZP0G7M13YTaNVTVTo51wYa0WOUmZ5He/IHnuP3BnPgh5vTEBC2qTIe9R76E4Q/Lac+jMFfCe6K4HQk7hXQDYJou0228m2neQ5OLnIVOM+0LlWXeq1rmpaQt6GfBpuYzEBeyt92LG9wYwrA1jWrMs75Y25f7wW5LDP8WdOBqQ2toAYrZyZClt5XMm7PTY65R/+QP82Q+rEUMbLDRLw2XdCNGdB5GuXkiTujK6uZWbfMHSBM11dBHd/U3McBbvjWleGwB66TPKh3+KO3kUogg6u5YQfLkGtcY4BekbCMI78RbpG4fQ6SvZNX1ja80ikBndhYyMInFnVQk5SNf2KYB6iCJkeAt24vYATt5XN1EbZ1WDqRZnSI88T/req2hxOmi+XAracWl2uJojrR6L86GGSMskbxzGnz3VhBDJblz5vrsXM3ErMjgESTlEiVwCaJEoBPMvYQY3EO2+A+3uW5mtLbPKoCU3eYrklV/C/CxiY0jTGm1XD2nwWTSkvSQJenESvXq+TWaabSMuEN14CzI4jCalzE0bgFvNfttGARXJBDCC2XlbKENbCEArlMLCbLag2zIOL1+aWskftZIQdfcG0kR9c6FXvrcW2TweSu80CcbRYHVSky9F+eJ/ivStw2zdiVSyvaaLCVI3N4xRePivgxZlLa2jzCqiDsy2m/J5rBhkcCQITeULTIQkAJMZ2lgDfNJSGbJ5B2ze0YK6JVctrwj5W1Eg3T1IZx8SRQ1bd/VhsL0AVAOn19sHXT0rgXvZhholwtIyiWnX7Fo132Et0tEFcWFltZnHAqqeGuKxqEKhAzq7A5NLqz3K8g1pFil0rbup/Z3kNFZB4gpdVq+plTiUzwWiGKKOVZI7mmvRubal7ZBal59bKa9zYE7UjgGqcPoipgpCmsNjl5Ea/GlftfdaaqpItcMk0jQdzJcJLlmSNPTh1ez0ehnYL7rxGrW8VcX3sm6Nqs8DcZCU0LlpdGG+YSmr17X9RqyPVpnm+Vl0bqbq7dI6/8iHAUkpNC1ycvA6ew33/mu4k+/W1Ay69p3nTSNE0KSE+/RE47ph9QLISt1SCZ0vZulsCyCqFEHlMu7U+ySHf4yWSxDZmo5vaxq8ob6k2tdqZ0cCqLom91sLHyCBANXiNDo3BYPDdf2zBrRn3yDSvy6Ac1ICZ6qgtCaN15ColUaqNgY1rSVdW8FZJorGeYCuLId1bgp/cZJo0/Ya8rMBfa0e6erFjIwhvQNosrhSt7IcZjSHXtUlSGkhdIk6OkNFmnEBqF8eKnMJWnNGAdXQjJy+gv/kRMa/07wTk9FkZuuN2O03h8/l0vLObq6jZiPqsVvGib76CNHufUhnTwDZ6auwOJ/xgNqeA2+UOP7zTQPfb8eji7FQKiFdvdgvP4AUOhpQVHWvrh5EPe74EXT2WpgLWNW8gSwJQ7r7KNz3BIU//0fs6AQSFcBrNmOQKWPJErRt5piRSw4kidoFW1GFuBB6cmeOwbVL0NO/vNZeJnwDabokLHvkMMwX0Uo0yNvDMwIuhDY7vhe75yuYsQnYvB1z+37iqUu4k0dxb72IO/MBeu0KlBerPEBDDJAVFVHbKKA1GZSfuYz74HWidRugqzf0/kRW3iv7QtaNUHjke5QX50nfeaVKkdfyho0WGUWQlNFkETO8GXvnQczuO5fScumNkd5+ZMNm7MTt6PlP8J99jDv7YaDcz51GizOtLbSlCzRMc7J02KXY8T3I0MaMpDArja1SNKliNmwJROXcNP7SZ+jMNcT7JRZnxcun6EIR0gQ7upPCwb8g+vqjmJGtVTN3LrhAoQMZGMZs3YndvhuzZUew7c/OwNQliDvq3E5q+yoOaeYC9batGpigtIz76D3c6WOhKWJMa7gRAWOxX3kI6eqBzi7csTeDdgRIXcPCyxQ6kS3jFO7PWm8DQ2HzFcFWNFuZEnEpdPWGZsqR50PobYjvKzEoykVUVTg6n6KzV3HH3sTeeAtmfG/ITbJx02aMshiDve1rdO7Yi3vnJdI3D+HOHAuCqO3qxh3IyFbiL32d6MsPYLbths7u5VZVL2AxoEGP/o+fkr76a/yFs0hnby5mOFpFU2jJdtJjr2PG91DYvjsLb7Tu6mo2LDU4TPTVRzA33oJe+gydvoYuzgUBxwWkZwBZtyHME60bqXELnwFbg9zRebAWf3GS8qGf4CZPBRdZAlxtmUqvYj4gIzfEoJcmSY8cwo5NYO+4b4k3XNkdrok7Ff8tdGBGJ2B0ogqGXgPw1VtdJdSKac4BWAulBdy7L+Ne+XWYH+jsqeYrq60FlrtEnYNINT/2x49Q7vh3OjZtx9ww1h5xTcYnLJvuykzYUo3htamvtQ1rheo5mREcO0L62nPo5fNBaFlfME/5aZp3Q1rggYnQhXnS916l/LN/xX9yMizYpe2TnQwYw2GWD0vUf0/jaWV1aTU0T54iefHnpG+/FPqNlcozZzIYtWaf6oaPtWaqMy7A/Bzpa79BogLxN7+LGb8l2EcF2IwJeUIuiqPNiisW4n2ISN7hjr9FcugnpG+9ENLtuNCyD7h2PmDFYjIzMwadnQrd3MUi0YEnsLfeU+3rNypMJAelUqOFZUNWYkJaXpwhffdlkt//AnfkBXSxCB2dq54NAKgbk1v9kJGIoTILZnfsJX7874juOID0DoCNcjzjUft/pR7ql/3fpfjZa7hXfkVy+KehOPMuNF4058Qw2mpOcI3j8RVgMwbTP4zdd4DowGPYXfugp79Kp9easrahwGt+oy6F4gzu5B/CaNyxN9C56eqmVznevmxO0Kv6kM5fx5x0ZdIrTfAXzqKv/Rr3+Rns+G3YHbsxm3cgQ5uQwWGkpz9fR6g4g05dRi99jv/sNOmnJ/CnPkA//gA/PxcmRyqhs4X2m0Y1QQ04mX5sbArVLium4K+Xd62MwCclNCkh3f2Yjdswm7ZhNmxGhjdj1m1AegehsyeAlo2yktZBuYwuFNHZKXTqEnr5c/yFyWx6fBItzmI6O9Eoa5bmqCwbCSASSL3OIXJFZh7fdgSvOzqsDC16XeP0baMUNfNL58PbKA7ZXlwIfEJnT0hY4kI4N03C5oszobefJqG0TcthB8u4/jVovKY92G1F5lP/RxWOR4h7WZHuyJj1OM3Xi2zH4ely3k5VM2a5HKKUydxm+WRFFUu0np7PZpSadXxrwrS2IdhE8ZEVIynnjfJSlJT5TWyZMIY9gMtFk63YcCtsaBTeKsOQYfpkqRdp6gjN+jmkZjfSfB2HLKJ4wIrIx+r1sLlUdG859J1yqgtGJKI1Rq++kVFrDVJTwZlsQCouZEccvpOa7HApYijXuyQN9qPGEC8mvqjw9qXF+H1z02/PX0mNeXHB6RsAsak+09UUDtqtp1kqvYz09KAujMbVc3pt/HwtrVYBKRgRD1pWfQkf/Xb88JkZA3Ch0PuSqvxQRU+mXsIzCpCoqte8cy3SSECyFqL2OrrJKwFPFa9KYkQoB/ked15/1Dc7+npwwey54eknNg+h9lFR8z3wB/oKNkKF1HnKqnhdBSbUo/AX9ihtzkQtg5NYhNgEe54t+TLwojf+h6TmucFfnb2mmqFNRQj6D8SLF7Z9LfX+oEPuMLAd4QagT9EYFbO6qKD86XvjDe/vgQR0RpTzinyiytvG6ot9X5p8RZ7FLz08vWQuNY+V699sG5y6qvsi4WFF9ov4ca/0o8SrDYvX++zpmn4vkqjqjEU+RPV36u3htGfo3fU/Ozr9DJjvPwOVp+X/F1ncVLLPiTICAAAAAElFTkSuQmCC"
   },
-  "description": "Unofficial etracker server tag: sends page views, orders, eCommerce events, conversions and custom events from GA4 and other clients to etracker.",
+  "description": "Unofficial etracker server tag: sends orders, conversions and custom events from GA4 and other clients to the etracker Conversion API, as companion of the etracker tracking code.",
   "containerContexts": [
     "SERVER"
   ]
@@ -64,16 +64,8 @@ ___TEMPLATE_PARAMETERS___
         "displayValue": "Automatic (by event name)"
       },
       {
-        "value": "pageview",
-        "displayValue": "Page view"
-      },
-      {
         "value": "order",
         "displayValue": "Order"
-      },
-      {
-        "value": "ecommerce",
-        "displayValue": "eCommerce event"
       },
       {
         "value": "conversion",
@@ -86,7 +78,7 @@ ___TEMPLATE_PARAMETERS___
     ],
     "simpleValueType": true,
     "defaultValue": "auto",
-    "help": "Automatic: page_view is sent as page view, purchase as order, view_item, view_item_list, add_to_cart, remove_from_cart and add_to_wishlist as eCommerce events. All other events are sent as custom events with the event name as category."
+    "help": "Automatic: purchase is sent as order, all other events as custom events with the event name as category. page_view is not sent: page views and product events only appear in the etracker reports if they come from the etracker tracking code."
   },
   {
     "type": "GROUP",
@@ -96,95 +88,17 @@ ___TEMPLATE_PARAMETERS___
     "subParams": [
       {
         "type": "CHECKBOX",
-        "name": "sendProductLists",
-        "checkboxText": "Send product list views (view_item_list)",
+        "name": "sendEcommerceEvents",
+        "checkboxText": "Send ecommerce events as custom events",
         "simpleValueType": true,
-        "defaultValue": false,
-        "help": "Like the option of the etracker eCommerce grabber, product list views are not sent by default."
+        "defaultValue": true,
+        "help": "GA4 ecommerce events like view_item, add_to_cart or begin_checkout appear in the event reports, not in the product reports of etracker."
       }
     ],
     "enablingConditions": [
       {
         "paramName": "action",
         "paramValue": "auto",
-        "type": "EQUALS"
-      }
-    ]
-  },
-  {
-    "type": "GROUP",
-    "name": "grpPage",
-    "displayName": "Page view",
-    "groupStyle": "ZIPPY_OPEN",
-    "subParams": [
-      {
-        "type": "RADIO",
-        "name": "pageNameSource",
-        "displayName": "Page name",
-        "radioItems": [
-          {
-            "value": "title",
-            "displayValue": "Page title (page_title, otherwise path)"
-          },
-          {
-            "value": "path",
-            "displayValue": "Path of page_location"
-          },
-          {
-            "value": "url",
-            "displayValue": "Full URL (page_location)"
-          },
-          {
-            "value": "field",
-            "displayValue": "Custom"
-          }
-        ],
-        "simpleValueType": true,
-        "defaultValue": "title",
-        "help": "etracker uses the page title as page name by default."
-      },
-      {
-        "type": "TEXT",
-        "name": "pageName",
-        "displayName": "Custom page name",
-        "simpleValueType": true,
-        "valueHint": "e.g. {{Page Name}}",
-        "valueValidators": [
-          {
-            "type": "NON_EMPTY"
-          }
-        ],
-        "enablingConditions": [
-          {
-            "paramName": "pageNameSource",
-            "paramValue": "field",
-            "type": "EQUALS"
-          }
-        ]
-      },
-      {
-        "type": "TEXT",
-        "name": "pageAreas",
-        "displayName": "Areas",
-        "simpleValueType": true,
-        "valueHint": "e.g. Shop/Products",
-        "help": "Areas (et_areas) of the page, separated by slashes. Also added to custom events."
-      }
-    ],
-    "enablingConditions": [
-      {
-        "paramName": "action",
-        "paramValue": "auto",
-        "type": "EQUALS"
-      },
-      {
-        "paramName": "action",
-        "paramValue": "pageview",
-        "type": "EQUALS"
-      },
-      {
-        "paramName": "action",
-        "paramValue": "custom",
         "type": "EQUALS"
       }
     ]
@@ -239,11 +153,6 @@ ___TEMPLATE_PARAMETERS___
       {
         "paramName": "action",
         "paramValue": "order",
-        "type": "EQUALS"
-      },
-      {
-        "paramName": "action",
-        "paramValue": "ecommerce",
         "type": "EQUALS"
       }
     ]
@@ -310,6 +219,14 @@ ___TEMPLATE_PARAMETERS___
         "displayName": "Type",
         "simpleValueType": true,
         "valueHint": "e.g. contact"
+      },
+      {
+        "type": "TEXT",
+        "name": "pageAreas",
+        "displayName": "Areas",
+        "simpleValueType": true,
+        "valueHint": "e.g. Shop/Products",
+        "help": "Areas (et_areas) of the page, separated by slashes."
       }
     ],
     "enablingConditions": [
@@ -413,7 +330,6 @@ ___TEMPLATE_PARAMETERS___
 
 ___SANDBOXED_JS_FOR_SERVER___
 
-const encodeUriComponent = require('encodeUriComponent');
 const getAllEventData = require('getAllEventData');
 const getCookieValues = require('getCookieValues');
 const getRemoteAddress = require('getRemoteAddress');
@@ -427,20 +343,16 @@ const Math = require('Math');
 const sendHttpRequest = require('sendHttpRequest');
 const sha256Sync = require('sha256Sync');
 
-// Page views use the request of the etracker tracking code, all other events the Conversion API.
-const PAGEVIEW_URL = 'https://www.etracker.de/cntcc';
+// Page views and product events only appear in the reports if they come from the etracker tracking code.
+// This tag sends what the Conversion API reports: orders, conversions and custom events.
 const EVENTS_URL = 'https://www.etracker.de/api/v6/tracking/events';
 const BOUNDARY = '----gtmEtrackerBoundary7d1f3a';
 const COOKIE_NAME = '_et_coid';
 
-// GA4 ecommerce events and their etracker eCommerce events, as in the GA4 grabber of the etracker code.
-const ECOMMERCE_EVENTS = {
-  view_item: 'viewProduct',
-  view_item_list: 'viewProductList',
-  add_to_cart: 'insertToBasket',
-  remove_from_cart: 'removeFromBasket',
-  add_to_wishlist: 'insertToWatchlist'
-};
+// GA4 ecommerce events besides purchase. In automatic mode they are optional custom events.
+const ECOMMERCE_EVENTS = ['view_item_list', 'select_item', 'view_item', 'add_to_cart', 'remove_from_cart',
+  'add_to_wishlist', 'view_cart', 'begin_checkout', 'add_shipping_info', 'add_payment_info', 'view_promotion',
+  'select_promotion', 'refund'];
 
 const eventData = getAllEventData();
 const eventName = str(eventData.event_name);
@@ -519,11 +431,11 @@ function resolveAction() {
   if (data.action !== 'auto') return data.action;
   if (eventName === 'page_view') return 'pageview';
   if (eventName === 'purchase') return 'order';
-  if (ECOMMERCE_EVENTS[eventName]) return 'ecommerce';
+  if (ECOMMERCE_EVENTS.indexOf(eventName) >= 0) return 'ecommerce';
   return 'custom';
 }
 
-/* ---------- eCommerce ---------- */
+/* ---------- orders ---------- */
 
 function product(item, currency) {
   const variant = str(item.item_variant);
@@ -578,24 +490,6 @@ function orderEvent() {
   return {eventType: 'order', eventVersion: 1, order: order};
 }
 
-function ecommerceEvent() {
-  const type = ECOMMERCE_EVENTS[eventName];
-  const list = items();
-  if (!type || list.length === 0) return null;
-  const cur = currency();
-  const payload = {};
-  if (type === 'viewProductList') {
-    payload.listType = 'genericlist';
-    payload.products = list.map(function (item) { return product(item, cur); });
-  } else {
-    payload.product = product(list[0], cur);
-    if (type !== 'viewProduct') payload.quantity = num(list[0].quantity) || 1;
-  }
-  const event = {eventType: type, eventVersion: 1};
-  event[type] = payload;
-  return event;
-}
-
 /* ---------- conversions and custom events ---------- */
 
 function conversionEvent() {
@@ -645,39 +539,6 @@ function send(url, options, body, what) {
   }, options, body);
 }
 
-function pageName() {
-  const location = str(eventData.page_location);
-  if (data.pageNameSource === 'field') return str(data.pageName).trim();
-  if (data.pageNameSource === 'url') return location;
-  let path = str(eventData.page_path);
-  if (path === '' && location !== '') {
-    const start = location.indexOf('/', location.indexOf('//') + 2);
-    path = start < 0 ? '/' : location.substring(start).split('?')[0].split('#')[0];
-  }
-  if (data.pageNameSource === 'path') return path;
-  return firstSet(eventData.page_title, path);
-}
-
-function sendPageview(id) {
-  const params = {
-    et: str(data.accountKey).trim(),
-    pagename: pageName(),
-    areas: str(data.pageAreas).trim(),
-    et_source_url: str(eventData.page_location),
-    et_ref: str(eventData.page_referrer),
-    coid: id
-  };
-  if (params.pagename === '' && params.et_source_url === '') {
-    skip('page view without page name and page_location.');
-    return;
-  }
-  const query = [];
-  for (const key in params) {
-    if (params[key] !== '') query.push(key + '=' + encodeUriComponent(params[key]));
-  }
-  send(PAGEVIEW_URL + '?' + query.join('&'), {method: 'GET', headers: headers()}, undefined, 'Page view');
-}
-
 function formPart(name, value) {
   return '--' + BOUNDARY + '\r\nContent-Disposition: form-data; name="' + name + '"\r\n\r\n' + value + '\r\n';
 }
@@ -695,22 +556,19 @@ function sendEvent(event, id) {
 const action = resolveAction();
 const id = visitorId();
 
-if (id === '') {
+if (action === 'pageview') {
+  skip('page views are tracked by the etracker tracking code.');
+} else if (action === 'ecommerce' && data.sendEcommerceEvents === false) {
+  skip(eventName + ' (sending ecommerce events as custom events is disabled).');
+} else if (id === '') {
   skip('no visitor ID (no ' + COOKIE_NAME + ' cookie, client ID or own ID).');
-} else if (action === 'pageview') {
-  sendPageview(id);
-} else if (action === 'ecommerce' && eventName === 'view_item_list' && data.action === 'auto' &&
-  data.sendProductLists !== true) {
-  skip('view_item_list (product list views are disabled).');
 } else {
-  const builders = {order: orderEvent, ecommerce: ecommerceEvent, conversion: conversionEvent, custom: customEvent};
-  const event = builders[action] ? builders[action]() : null;
+  const builders = {order: orderEvent, conversion: conversionEvent, custom: customEvent, ecommerce: customEvent};
+  const event = builders[action]();
   if (event) {
     sendEvent(event, id);
   } else if (action === 'order') {
     skip('order without transaction_id.');
-  } else if (action === 'ecommerce') {
-    skip(eventName + ' without items.');
   } else {
     skip('no event name.');
   }
@@ -793,10 +651,6 @@ ___SERVER_PERMISSIONS___
           "value": {
             "type": 2,
             "listItem": [
-              {
-                "type": 1,
-                "string": "https://www.etracker.de/cntcc*"
-              },
               {
                 "type": 1,
                 "string": "https://www.etracker.de/api/v6/tracking/events"
@@ -940,38 +794,35 @@ ___SERVER_PERMISSIONS___
 ___TESTS___
 
 scenarios:
-- name: Page view with page title, URL, referrer and client data
+- name: Page view is not sent
+  code: |-
+    eventData.event_name = 'page_view';
+
+    runCode(mockData);
+
+    assertThat(requests.length).isEqualTo(0);
+    assertApi('gtmOnSuccess').wasCalled();
+- name: Custom event with client data and visitor ID from client ID
   code: |-
     runCode(mockData);
 
     assertThat(requests.length).isEqualTo(1);
-    assertThat(requests[0].url).isEqualTo('https://www.etracker.de/cntcc?et=AbC1dE&pagename=Shirt%20%7C%20Shop' +
-      '&et_source_url=https%3A%2F%2Fshop.example%2Fp%2Fshirt%3Futm_source%3Dnews&et_ref=https%3A%2F%2Fwww.google.com%2F' +
-      '&coid=6e45622cf46442382d6378918352ad85');
-    assertThat(requests[0].options.method).isEqualTo('GET');
+    assertThat(requests[0].url).isEqualTo('https://www.etracker.de/api/v6/tracking/events');
+    assertThat(requests[0].options.method).isEqualTo('POST');
     assertThat(requests[0].options.headers).isEqualTo({'X-Forwarded-For': '203.0.113.7',
-      'User-Agent': 'Mozilla/5.0 Test', 'Accept-Language': 'de-de'});
+      'User-Agent': 'Mozilla/5.0 Test', 'Accept-Language': 'de-de',
+      'Content-Type': 'multipart/form-data; boundary=----gtmEtrackerBoundary7d1f3a'});
     assertThat(requests[0].options.timeout).isEqualTo(2000);
+    assertThat(formField(requests[0].body, 'et')).isEqualTo('AbC1dE');
+    assertThat(formField(requests[0].body, 'user_id')).isEqualTo('6e45622cf46442382d6378918352ad85');
     assertApi('gtmOnSuccess').wasCalled();
-- name: Page name from path or custom field, areas
-  code: |-
-    eventData.page_title = undefined;
-    mockData.pageAreas = 'Shop/Products';
-    runCode(mockData);
-    mockData.pageNameSource = 'field';
-    mockData.pageName = 'Product detail';
-    runCode(mockData);
-
-    assertThat(query(requests[0].url).pagename).isEqualTo('/p/shirt');
-    assertThat(query(requests[0].url).areas).isEqualTo('Shop/Products');
-    assertThat(query(requests[1].url).pagename).isEqualTo('Product detail');
 - name: Visitor ID from etracker cookie
   code: |-
     mock('getCookieValues', (name) => name === '_et_coid' ? ['108BF9A85547EDB1108BF9A85547EDB1'] : []);
 
     runCode(mockData);
 
-    assertThat(query(requests[0].url).coid).isEqualTo('108bf9a85547edb1108bf9a85547edb1');
+    assertThat(formField(requests[0].body, 'user_id')).isEqualTo('108bf9a85547edb1108bf9a85547edb1');
 - name: Custom visitor ID is kept or hashed
   code: |-
     mockData.visitorIdSource = 'field';
@@ -980,8 +831,8 @@ scenarios:
     mockData.visitorId = 'crm-42';
     runCode(mockData);
 
-    assertThat(query(requests[0].url).coid).isEqualTo('0123456789abcdef0123456789abcdef');
-    assertThat(query(requests[1].url).coid).isEqualTo('c995655d9d4b04d624bc48b0bf3e4e77');
+    assertThat(formField(requests[0].body, 'user_id')).isEqualTo('0123456789abcdef0123456789abcdef');
+    assertThat(formField(requests[1].body, 'user_id')).isEqualTo('c995655d9d4b04d624bc48b0bf3e4e77');
 - name: Cookie only without cookie is not sent
   code: |-
     mockData.visitorIdSource = 'cookie';
@@ -1043,30 +894,18 @@ scenarios:
     assertThat(requests.length).isEqualTo(1);
     assertThat(events(requests[0].body)[0].order.status).isEqualTo('lead');
     assertThat(events(requests[0].body)[0].order.currency).isEqualTo('EUR');
-- name: Add to cart as eCommerce event
+- name: Ecommerce events as custom events unless disabled
   code: |-
     eventData.event_name = 'add_to_cart';
-    eventData.currency = 'USD';
     eventData.items = [{item_id: 'SKU2', item_name: 'Cap', price: 15, quantity: 3}];
-
+    mockData.pageAreas = 'Shop/Caps';
     runCode(mockData);
-
-    assertThat(events(requests[0].body)).isEqualTo([{eventType: 'insertToBasket', eventVersion: 1,
-      insertToBasket: {product: {id: 'SKU2', name: 'Cap', category: ['', '', '', ''], price: '15', currency: 'USD',
-        variants: {}, coupon: '', discount: '0'}, quantity: 3}}]);
-- name: Product list views only if enabled
-  code: |-
-    eventData.event_name = 'view_item_list';
-    eventData.items = [{item_id: 'A'}, {item_id: 'B'}];
-    runCode(mockData);
-    mockData.sendProductLists = true;
+    mockData.sendEcommerceEvents = false;
     runCode(mockData);
 
     assertThat(requests.length).isEqualTo(1);
-    const list = events(requests[0].body)[0];
-    assertThat(list.eventType).isEqualTo('viewProductList');
-    assertThat(list.viewProductList.listType).isEqualTo('genericlist');
-    assertThat(list.viewProductList.products.length).isEqualTo(2);
+    assertThat(events(requests[0].body)).isEqualTo([{eventType: 'userDefined', eventVersion: 1, userDefined: {
+      category: 'add_to_cart', url: 'https://shop.example/p/shirt?utm_source=news', areas: 'Shop/Caps'}}]);
 - name: Other events as custom event with event name
   code: |-
     eventData.event_name = 'generate_lead';
@@ -1097,7 +936,8 @@ scenarios:
 
     runCode(mockData);
 
-    assertThat(requests[0].options.headers).isEqualTo({'Accept-Language': 'de-de'});
+    assertThat(requests[0].options.headers).isEqualTo({'Accept-Language': 'de-de',
+      'Content-Type': 'multipart/form-data; boundary=----gtmEtrackerBoundary7d1f3a'});
 - name: Error status fails the tag
   code: |-
     responseStatus = 400;
@@ -1112,7 +952,7 @@ setup: |-
   const mockData = {
     accountKey: 'AbC1dE',
     action: 'auto',
-    pageNameSource: 'title',
+    sendEcommerceEvents: true,
     orderStatus: 'sale',
     defaultCurrency: 'EUR',
     visitorIdSource: 'auto',
@@ -1121,7 +961,7 @@ setup: |-
   };
 
   const eventData = {
-    event_name: 'page_view',
+    event_name: 'generate_lead',
     page_location: 'https://shop.example/p/shirt?utm_source=news',
     page_referrer: 'https://www.google.com/',
     page_title: 'Shirt | Shop',
@@ -1138,17 +978,6 @@ setup: |-
     requests.push({url: url, options: options, body: body});
     callback(responseStatus, {}, '');
   });
-
-  // Query parameters of a page view request, decoded.
-  const query = (url) => {
-    const result = {};
-    url.split('?')[1].split('&').forEach((pair) => {
-      const parts = pair.split('=');
-      result[parts[0]] = decodeUri(parts[1]);
-    });
-    return result;
-  };
-  const decodeUri = require('decodeUriComponent');
 
   // Value of a field in a multipart/form-data body.
   const formField = (body, name) => body.split('name="' + name + '"\r\n\r\n')[1].split('\r\n')[0];
