@@ -1,5 +1,5 @@
 homepage: "https://github.com/mbaersch/etracker-tag-server"
 documentation: "https://github.com/mbaersch/etracker-tag-server#readme"
 versions:
-  - sha: 48613368bc24a5ecd28464843278af9b75bc3c6a
+  - sha: 8ef6e321ec1d4a7b4a27b044c999ca248574a230
     changeNotes: Initial release.
