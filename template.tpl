@@ -564,8 +564,10 @@ function orderEvent() {
       })
     }
   };
+  // Without a coupon of the transaction, the order gets the first coupon of the items. Every product keeps its own.
+  const itemCoupons = items().map(function (item) { return str(item.coupon); }).filter(isSet);
   const optional = {
-    coupon: eventData.coupon,
+    coupon: firstSet(eventData.coupon, itemCoupons[0]),
     customerGroup: data.customerGroup,
     deliveryConditions: eventData.shipping_tier,
     paymentConditions: eventData.payment_type
@@ -983,6 +985,20 @@ scenarios:
       basket: {id: 'T-1001', products: [{product: {id: 'SKU1', name: 'Shirt', category: ['Men', 'Shirts', '', ''],
         price: '29.9', currency: 'EUR', variants: {var1: 'red'}, coupon: '', discount: '5'}, quantity: 2}]},
       coupon: 'XMAS', customerGroup: 'new', deliveryConditions: 'DHL', paymentConditions: 'PayPal'}}]);
+- name: Order coupon from first item coupon
+  code: |-
+    eventData.event_name = 'purchase';
+    eventData.transaction_id = 'T-1002';
+    eventData.value = 30;
+    eventData.items = [{item_id: 'A', price: 10, quantity: 1}, {item_id: 'B', price: 10, coupon: 'B10', quantity: 1},
+      {item_id: 'C', price: 10, coupon: 'C20', quantity: 1}];
+
+    runCode(mockData);
+
+    const order = events(requests[0].body)[0].order;
+    assertThat(order.coupon).isEqualTo('B10');
+    assertThat(order.basket.products[1].product.coupon).isEqualTo('B10');
+    assertThat(order.basket.products[2].product.coupon).isEqualTo('C20');
 - name: Order as lead, without transaction ID not sent
   code: |-
     eventData.event_name = 'purchase';
@@ -1110,4 +1126,4 @@ setup: |-
 
 ___NOTES___
 
-Created on 09.12.2026, 13:20:24
+Created on 09.12.2026, 16:33:58

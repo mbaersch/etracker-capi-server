@@ -54,7 +54,7 @@ eCommerce event, conversion or custom event) can be set instead, e.g. for a conv
 | `transaction_id` | order number and basket ID |
 | `value` | order price |
 | `currency`, else *Default currency* | currency |
-| `coupon` | coupon |
+| `coupon`, else first `coupon` of `items` | coupon of the order (each product keeps its own coupon) |
 | `shipping_tier` | delivery conditions |
 | `payment_type` | payment conditions |
 | *Customer group* | customer group |
