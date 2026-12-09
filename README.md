@@ -112,7 +112,7 @@ real-time view but not in the reports.
 | Reads event data | any |
 | Reads cookies | `_et_coid` |
 | Sends HTTP requests | `https://www.etracker.de/cntcc*`, `https://www.etracker.de/api/v6/tracking/events` |
-| Reads request | `user-agent` header, remote address |
+| Reads request | Headers `user-agent`, `forwarded`, `x-forwarded-for` and the remote address, only if the event has no `user_agent` / `ip_override` |
 | Logs to console | debug mode only |
 
 ## Development
