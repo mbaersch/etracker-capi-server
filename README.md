@@ -102,7 +102,8 @@ The tag fails if etracker responds with a status other than 2xx, e.g. for a wron
 written to the console in preview mode, prefixed with `[etracker tag]`.
 
 The Conversion API accepts unknown event types and fields without an error: check new setups in the etracker
-real-time view and reports.
+real-time view and reports. Visits with bot user agents, e.g. `HeadlessChrome` of test tools, show up in the
+real-time view but not in the reports.
 
 ## Permissions
 
