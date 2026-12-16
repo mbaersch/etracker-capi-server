@@ -16,7 +16,7 @@ Leads can be confirmed or orders cancelled with the companion template
 
 This template is not affiliated with or supported by etracker.
 
-![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-submitted-orange) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/etracker-capi-server) ![License](https://img.shields.io/github/license/mbaersch/etracker-capi-server)
+[![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-published-green)](https://tagmanager.google.com/gallery/#/owners/mbaersch/templates/etracker-capi-server) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/etracker-capi-server) ![License](https://img.shields.io/github/license/mbaersch/etracker-capi-server)
 
 ## Setup
 
