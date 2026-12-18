@@ -24,6 +24,8 @@ This template is not affiliated with or supported by etracker.
 2. Create a tag, enter the **account key** of your etracker code (`data-secure-code="..."`) and add a trigger
    for the events to send, e.g. all events of the GA4 client.
 
+![etracker Conversion API tag settings](res/etracker-template.jpg)
+
 ## Actions
 
 With *Action* set to *Automatic* (default), the event name decides what is sent:
